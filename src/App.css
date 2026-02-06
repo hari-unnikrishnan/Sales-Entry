@@ -1,0 +1,183 @@
+/* ===== Global Reset ===== */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  /* margin: 0; */
+  background: linear-gradient(135deg, #eef2f3, #d9e4ec);
+  padding: 20px;
+}
+
+/* ===== Main Container ===== */
+.sales-container {
+  max-width: 1200px;
+  margin: auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  margin-left: 128px;
+}
+
+/* ===== Page Title ===== */
+.sales-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  letter-spacing: 1px;
+}
+
+/* ===== Fieldset Styling ===== */
+fieldset {
+  border: none;
+  margin-bottom: 25px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f9fbfc;
+  box-shadow: inset 0 0 0 1px #e3e8ee;
+}
+
+legend {
+  padding: 0 12px;
+  font-weight: bold;
+  color: #34495e;
+}
+
+/* ===== Header Section Layout ===== */
+fieldset:first-of-type {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+}
+
+/* ===== Inputs ===== */
+input,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccd6dd;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+input[readonly] {
+  background: #3b3b3b;
+  font-weight: bold;
+}
+
+/* ===== Detail Table ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+thead {
+  background: #2c3e50;
+  color: #ffffff;
+}
+
+th{
+   padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #e6ecf1;
+}
+td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #e6ecf1;
+  /* background-color: #2c3e50; */
+  color: black;
+}
+
+tbody tr:hover {
+  background: #f1f7fb;
+}
+
+/* ===== Amount Column ===== */
+td:last-child {
+  white-space: nowrap;
+}
+
+/* ===== Buttons ===== */
+button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+/* Add Row Button */
+button.add-row {
+  margin-top: 10px;
+  background: #27ae60;
+  color: #fff;
+}
+
+button.add-row:hover {
+  background: #219150;
+}
+
+/* Delete Row Button */
+button.delete-row {
+  background: #e74c3c;
+  color: #fff;
+}
+
+button.delete-row:hover {
+  background: #c0392b;
+}
+
+/* Save & Print Buttons */
+.action-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+button.save {
+  background: #3498db;
+  color: #fff;
+}
+
+button.save:hover {
+  background: #2c80b4;
+}
+
+button.print {
+  background: #8e44ad;
+  color: #fff;
+}
+
+button.print:hover {
+  background: #732d91;
+}
+
+/* ===== Print Mode ===== */
+@media print {
+  body {
+    background: #fff;
+  }
+
+  button,
+  .action-buttons {
+    display: none;
+  }
+
+  fieldset {
+    box-shadow: none;
+    background: #fff;
+  }
+}
